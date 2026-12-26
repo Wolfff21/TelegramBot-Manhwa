@@ -1,8 +1,7 @@
-flask
-requests
 pyppeteer
-pyrogram
-tgcrypto
+pyppeteer-stealth
+pyrofork
+flask
 img2pdf
 Pillow
-pyppeteer-stealth
+requests
