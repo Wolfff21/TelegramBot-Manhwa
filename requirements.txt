@@ -1,7 +1,3 @@
-pyppeteer
-pyppeteer-stealth
+todus-sdk
 pyrofork
-flask
-img2pdf
-Pillow
 requests
