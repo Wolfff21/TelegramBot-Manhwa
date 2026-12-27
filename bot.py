@@ -24,7 +24,7 @@ API_HASH = os.environ["API_HASH"]
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 ADMIN_ID = int(os.environ["ADMIN_ID"])
 TODUS_PHONE = os.environ["TODUS_PHONE"]
-PORT = int(os.environ.get("PORT", 10000))
+PORT = int(os.environ.get("PORT") or 10000)
 
 CONFIG_FILE = "user_config.json"
 DEFAULT_CONFIG = {
