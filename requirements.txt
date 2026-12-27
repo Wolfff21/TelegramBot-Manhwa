@@ -2,3 +2,4 @@ todus-sdk
 pyrofork
 requests
 flask
+TgCrypto
